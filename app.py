@@ -1,0 +1,6 @@
+print("========================")
+print("Welcome to Docker App!")
+print("Student Name: Mai")
+print("Application: Python")
+print("This app is running inside Docker!")
+print("========================")
